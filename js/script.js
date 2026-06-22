@@ -478,8 +478,3 @@ function saveBlog(blogId) {
     
     alert('Blog saved to your collection!');
 }
-
-// Initialize on page load
-loadBlogs();
-loadFeaturedArticles();
-loadCategories();
